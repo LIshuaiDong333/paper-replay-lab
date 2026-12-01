@@ -1,8 +1,10 @@
 # Paper Replay Lab · 论文复现实验室
 
-**[打开中文交互讲解](https://lishuaidong333.github.io/paper-replay-lab/)**
+**[打开中文交互讲解](https://lishuaidong333.github.io/paper-replay-lab/)** · [研究项目索引](https://github.com/LIshuaiDong333)
 
 从一个容易检查的问题开始：同一张专业软件截图，多看几个局部，能纠正多少次点击，又会让多少次原本正确的点击失分？这里的四个实验都提供同样的阅读路径：先看论文提出的问题，再看可执行的方法，最后核对实测数值和适用范围。
+
+![MVP 多视角定位实验的交互讲解、命中率和改判记录。](preview.png)
 
 | 论文 | 我们实际运行了什么 | 可核对的结果 |
 | --- | --- | --- |
