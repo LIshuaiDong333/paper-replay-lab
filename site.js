@@ -1,6 +1,15 @@
 'use strict';
 const repo = 'https://github.com/LIshuaiDong333/paper-replay-lab/blob/main/';
 const pages = {
+  'variant-audit': {
+    folder: 'reasoning-eval', script: 'variant_audit.py', data: 'audit-results.json', venue: '本项目原创扩展 · DynaMath',
+    title: '只能抽查三个变体，先测哪一个？',
+    intro: '一道母题只要有一个变体答错，就能暴露不稳定性。在给新模型做检查时，其他模型过去犯过的错能否帮我们更快找到反例？',
+    method: '按发表顺序、跨题排序、同题同行排序三种策略逐个读取判分，首次失败即停止。跨题排序只从其他模型、其他四折母题学习；同题排序还使用其他模型在当前母题上的历史判分。',
+    scope: '被测模型的答案只用于计分。成本按新读取的目标模型判分次数计算；同题策略假定其余 13 个模型的历史记录已存在。一次未找到失败仍可能漏掉不稳定母题。',
+    url: 'https://github.com/DynaMath/DynaMath/tree/598c3c3d732422d29580e9ecf8f2a7928a068fdd',
+    heading: '抽查预算与漏检', control: '目标模型', render: audit
+  },
   mvp: {
     folder: 'gui-grounding', script: 'replay.py', venue: 'CVPR 2026 · MVP',
     title: '多视角能点得更准吗？',
@@ -109,6 +118,44 @@ function dyna(data) {
       heading,label,range,note(fmt(m.seeds)+' 道母题，'+fmt(m.verdicts)+' 条判分。'+fmt(m.perfect_seeds)+' 道母题的十个变体全部正确。'));
   });
 }
+function audit(data) {
+  const labels = {published:'发表顺序', cold:'跨题排序', peer:'同题同行排序'};
+  configure([['all','全部模型'],...data.models.map(m=>[m.model,m.model])], 'all', key=>{
+    const models = key==='all' ? data.models : data.models.filter(m=>m.model===key);
+    const fragile = models.reduce((n,m)=>n+m.fragile,0);
+    const range = el('input'); range.type='range'; range.id='audit-cap';
+    range.min=1; range.max=10; range.value=3;
+    const label = el('label'); label.htmlFor=range.id;
+    const score = el('div'); score.setAttribute('aria-live','polite');
+    const update = ()=>{
+      const k=Number(range.value);
+      label.textContent='每个模型、每道母题最多抽查 '+k+' 个变体';
+      const rows=Object.entries(labels).map(([id,name])=>{
+        const values=models.map(m=>m.methods[id][k-1]);
+        const detected=values.reduce((n,v)=>n+v.detected,0);
+        return [name,fmt(detected),fmt(fragile-detected),fmt(values.reduce((n,v)=>n+v.probes,0))];
+      });
+      score.replaceChildren(table(['顺序','检出','漏检','目标判分次数'],rows),
+        note('对照十个完整判分，共有 '+fmt(fragile)+' 个模型与母题的组合至少错过一次。抽查达到上限就停止。'));
+    };
+    range.oninput=update; update();
+    out.replaceChildren(label,range,score);
+    if (models.length===1) {
+      const examples=Object.entries(models[0].examples);
+      if (examples.length) {
+        out.append(el('h4','同题排序何时更快，何时更慢？','results-heading'));
+        for (const [kind,e] of examples) {
+          const item=el('details',undefined,'audit-example');
+          item.append(el('summary',e.question+' · '+(kind==='earlier'?'提早':'推迟')+'发现失败'),
+            note('首次发现失败的检查序号：发表顺序 '+e.first.published+'，同题排序 '+e.first.peer+'。'),
+            note('同题顺序（变体编号）：'+e.order.join(' → ')),
+            table(['变体','同行答错数 / 13','目标模型'],e.order.map(v=>[v,e.peer_failures[v-1],e.target_passed[v-1]?'正确':'错误'])));
+          out.append(item);
+        }
+      }
+    }
+  });
+}
 function dif(data) {
   const means=data.retrieval.mean_by_condition, offsets=[...new Set(means.map(r=>r.offset))];
   configure(offsets.map(i=>[String(i),i>0?'+'+i:String(i)]),'4',key=>{
@@ -150,13 +197,14 @@ async function openPaper() {
   document.title=p.venue+' · Paper Replay Lab';
   document.querySelectorAll('nav a').forEach(a=>{if(a.hash==='#'+key)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
   for(const [id,value] of Object.entries({venue:p.venue,question:p.title,intro:p.intro,method:p.method,scope:p.scope,'exp-title':p.heading,'control-label':p.control}))$(id).textContent=value;
-  const links=[['会议论文 ↗',p.url],['中文复现讲解',repo+p.folder+'/README.md'],['运行代码',repo+p.folder+'/'+p.script],['原始结果 JSON','./'+p.folder+'/results.json']];
+  const dataUrl='./'+p.folder+'/'+(p.data || 'results.json');
+  const links=[[key==='variant-audit'?'判分数据来源 ↗':'会议论文 ↗',p.url],['中文复现讲解',repo+p.folder+'/README.md'],['运行代码',repo+p.folder+'/'+p.script],['原始结果 JSON',dataUrl]];
   $('links').replaceChildren(...links.map(([text,url])=>{const a=el('a',text);a.href=url;return a;}));
   $('reading').setAttribute('aria-busy','true');$('control').disabled=true;$('control').replaceChildren();$('control').onchange=null;
   out.replaceChildren(note('正在加载复现结果…'));
   try {
     if(!cache.has(key)) {
-      const resp=await fetch('./'+p.folder+'/results.json');if(!resp.ok)throw Error('HTTP '+resp.status);
+      const resp=await fetch(dataUrl);if(!resp.ok)throw Error('HTTP '+resp.status);
       cache.set(key,await resp.json());
     }
     if(token===version)p.render(cache.get(key));

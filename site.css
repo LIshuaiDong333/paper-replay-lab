@@ -49,3 +49,7 @@ nav a[aria-current="page"]:after { background: #b67848; }
 .metric { border: 0; padding: 0; }
 .metric:nth-child(2) { border-left: 1px solid var(--book-line); padding-left: 14px; }
 .metric strong { font-family: Georgia, serif; font-variant-numeric: lining-nums tabular-nums; }
+@media (min-width: 781px) { nav { grid-template-columns: repeat(5, minmax(0, 1fr)); } }
+@media (min-width: 521px) and (max-width: 780px) { nav { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.audit-example { border-top: 1px solid var(--book-line); padding-block: 8px; }
+.audit-example summary { cursor: pointer; color: var(--book-ink); }

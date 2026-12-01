@@ -1,0 +1,3129 @@
+{
+  "commit": "598c3c3d732422d29580e9ecf8f2a7928a068fdd",
+  "folds": 5,
+  "peer_count": 13,
+  "models": [
+    {
+      "model": "GPT-4o",
+      "questions": 501,
+      "fragile": 327,
+      "methods": {
+        "published": [
+          {
+            "detected": 178,
+            "probes": 501
+          },
+          {
+            "detected": 234,
+            "probes": 824
+          },
+          {
+            "detected": 268,
+            "probes": 1091
+          },
+          {
+            "detected": 289,
+            "probes": 1324
+          },
+          {
+            "detected": 301,
+            "probes": 1536
+          },
+          {
+            "detected": 310,
+            "probes": 1736
+          },
+          {
+            "detected": 317,
+            "probes": 1927
+          },
+          {
+            "detected": 321,
+            "probes": 2111
+          },
+          {
+            "detected": 323,
+            "probes": 2291
+          },
+          {
+            "detected": 327,
+            "probes": 2469
+          }
+        ],
+        "cold": [
+          {
+            "detected": 178,
+            "probes": 501
+          },
+          {
+            "detected": 238,
+            "probes": 824
+          },
+          {
+            "detected": 271,
+            "probes": 1087
+          },
+          {
+            "detected": 286,
+            "probes": 1317
+          },
+          {
+            "detected": 301,
+            "probes": 1532
+          },
+          {
+            "detected": 307,
+            "probes": 1732
+          },
+          {
+            "detected": 310,
+            "probes": 1926
+          },
+          {
+            "detected": 317,
+            "probes": 2117
+          },
+          {
+            "detected": 322,
+            "probes": 2301
+          },
+          {
+            "detected": 327,
+            "probes": 2480
+          }
+        ],
+        "peer": [
+          {
+            "detected": 240,
+            "probes": 501
+          },
+          {
+            "detected": 274,
+            "probes": 762
+          },
+          {
+            "detected": 284,
+            "probes": 989
+          },
+          {
+            "detected": 300,
+            "probes": 1206
+          },
+          {
+            "detected": 312,
+            "probes": 1407
+          },
+          {
+            "detected": 318,
+            "probes": 1596
+          },
+          {
+            "detected": 320,
+            "probes": 1779
+          },
+          {
+            "detected": 326,
+            "probes": 1960
+          },
+          {
+            "detected": 327,
+            "probes": 2135
+          },
+          {
+            "detected": 327,
+            "probes": 2309
+          }
+        ]
+      },
+      "examples": {
+        "later": {
+          "question": "Q2",
+          "peer_failures": [
+            6,
+            5,
+            4,
+            4,
+            2,
+            5,
+            5,
+            6,
+            5,
+            4
+          ],
+          "target_passed": [
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "order": [
+            8,
+            1,
+            9,
+            7,
+            2,
+            6,
+            4,
+            3,
+            10,
+            5
+          ],
+          "first": {
+            "published": 1,
+            "cold": 6,
+            "peer": 2
+          }
+        },
+        "earlier": {
+          "question": "Q5",
+          "peer_failures": [
+            9,
+            6,
+            0,
+            0,
+            2,
+            0,
+            3,
+            3,
+            1,
+            1
+          ],
+          "target_passed": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            true,
+            true
+          ],
+          "order": [
+            1,
+            2,
+            8,
+            7,
+            5,
+            9,
+            10,
+            3,
+            4,
+            6
+          ],
+          "first": {
+            "published": 8,
+            "cold": 5,
+            "peer": 3
+          }
+        }
+      }
+    },
+    {
+      "model": "Gemini Pro 1.5",
+      "questions": 501,
+      "fragile": 365,
+      "methods": {
+        "published": [
+          {
+            "detected": 194,
+            "probes": 501
+          },
+          {
+            "detected": 260,
+            "probes": 808
+          },
+          {
+            "detected": 285,
+            "probes": 1049
+          },
+          {
+            "detected": 307,
+            "probes": 1265
+          },
+          {
+            "detected": 319,
+            "probes": 1459
+          },
+          {
+            "detected": 331,
+            "probes": 1641
+          },
+          {
+            "detected": 343,
+            "probes": 1811
+          },
+          {
+            "detected": 349,
+            "probes": 1969
+          },
+          {
+            "detected": 360,
+            "probes": 2121
+          },
+          {
+            "detected": 365,
+            "probes": 2262
+          }
+        ],
+        "cold": [
+          {
+            "detected": 194,
+            "probes": 501
+          },
+          {
+            "detected": 252,
+            "probes": 808
+          },
+          {
+            "detected": 282,
+            "probes": 1057
+          },
+          {
+            "detected": 302,
+            "probes": 1276
+          },
+          {
+            "detected": 315,
+            "probes": 1475
+          },
+          {
+            "detected": 327,
+            "probes": 1661
+          },
+          {
+            "detected": 343,
+            "probes": 1835
+          },
+          {
+            "detected": 351,
+            "probes": 1993
+          },
+          {
+            "detected": 358,
+            "probes": 2143
+          },
+          {
+            "detected": 365,
+            "probes": 2286
+          }
+        ],
+        "peer": [
+          {
+            "detected": 245,
+            "probes": 501
+          },
+          {
+            "detected": 287,
+            "probes": 757
+          },
+          {
+            "detected": 312,
+            "probes": 971
+          },
+          {
+            "detected": 335,
+            "probes": 1160
+          },
+          {
+            "detected": 343,
+            "probes": 1326
+          },
+          {
+            "detected": 351,
+            "probes": 1484
+          },
+          {
+            "detected": 356,
+            "probes": 1634
+          },
+          {
+            "detected": 360,
+            "probes": 1779
+          },
+          {
+            "detected": 363,
+            "probes": 1920
+          },
+          {
+            "detected": 365,
+            "probes": 2058
+          }
+        ]
+      },
+      "examples": {
+        "earlier": {
+          "question": "Q3",
+          "peer_failures": [
+            6,
+            6,
+            5,
+            7,
+            8,
+            5,
+            7,
+            6,
+            4,
+            7
+          ],
+          "target_passed": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "order": [
+            5,
+            7,
+            4,
+            10,
+            8,
+            2,
+            1,
+            3,
+            6,
+            9
+          ],
+          "first": {
+            "published": 10,
+            "cold": 7,
+            "peer": 4
+          }
+        },
+        "later": {
+          "question": "Q13",
+          "peer_failures": [
+            8,
+            10,
+            8,
+            9,
+            8,
+            10,
+            8,
+            8,
+            9,
+            9
+          ],
+          "target_passed": [
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "order": [
+            6,
+            2,
+            9,
+            4,
+            10,
+            3,
+            5,
+            7,
+            8,
+            1
+          ],
+          "first": {
+            "published": 1,
+            "cold": 7,
+            "peer": 5
+          }
+        }
+      }
+    },
+    {
+      "model": "InternVL2-26B",
+      "questions": 501,
+      "fragile": 429,
+      "methods": {
+        "published": [
+          {
+            "detected": 281,
+            "probes": 501
+          },
+          {
+            "detected": 351,
+            "probes": 721
+          },
+          {
+            "detected": 387,
+            "probes": 871
+          },
+          {
+            "detected": 401,
+            "probes": 985
+          },
+          {
+            "detected": 412,
+            "probes": 1085
+          },
+          {
+            "detected": 415,
+            "probes": 1174
+          },
+          {
+            "detected": 420,
+            "probes": 1260
+          },
+          {
+            "detected": 423,
+            "probes": 1341
+          },
+          {
+            "detected": 425,
+            "probes": 1419
+          },
+          {
+            "detected": 429,
+            "probes": 1495
+          }
+        ],
+        "cold": [
+          {
+            "detected": 310,
+            "probes": 501
+          },
+          {
+            "detected": 369,
+            "probes": 692
+          },
+          {
+            "detected": 394,
+            "probes": 824
+          },
+          {
+            "detected": 411,
+            "probes": 931
+          },
+          {
+            "detected": 414,
+            "probes": 1021
+          },
+          {
+            "detected": 419,
+            "probes": 1108
+          },
+          {
+            "detected": 424,
+            "probes": 1190
+          },
+          {
+            "detected": 424,
+            "probes": 1267
+          },
+          {
+            "detected": 428,
+            "probes": 1344
+          },
+          {
+            "detected": 429,
+            "probes": 1417
+          }
+        ],
+        "peer": [
+          {
+            "detected": 345,
+            "probes": 501
+          },
+          {
+            "detected": 392,
+            "probes": 657
+          },
+          {
+            "detected": 408,
+            "probes": 766
+          },
+          {
+            "detected": 415,
+            "probes": 859
+          },
+          {
+            "detected": 418,
+            "probes": 945
+          },
+          {
+            "detected": 422,
+            "probes": 1028
+          },
+          {
+            "detected": 425,
+            "probes": 1107
+          },
+          {
+            "detected": 425,
+            "probes": 1183
+          },
+          {
+            "detected": 425,
+            "probes": 1259
+          },
+          {
+            "detected": 429,
+            "probes": 1335
+          }
+        ]
+      },
+      "examples": {
+        "earlier": {
+          "question": "Q8",
+          "peer_failures": [
+            8,
+            6,
+            8,
+            12,
+            10,
+            7,
+            10,
+            12,
+            8,
+            11
+          ],
+          "target_passed": [
+            true,
+            false,
+            false,
+            false,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "order": [
+            8,
+            4,
+            10,
+            5,
+            7,
+            3,
+            9,
+            1,
+            6,
+            2
+          ],
+          "first": {
+            "published": 2,
+            "cold": 2,
+            "peer": 1
+          }
+        },
+        "later": {
+          "question": "Q13",
+          "peer_failures": [
+            8,
+            10,
+            7,
+            9,
+            7,
+            10,
+            7,
+            7,
+            8,
+            9
+          ],
+          "target_passed": [
+            false,
+            true,
+            false,
+            true,
+            false,
+            true,
+            false,
+            false,
+            false,
+            false
+          ],
+          "order": [
+            2,
+            6,
+            10,
+            4,
+            9,
+            1,
+            5,
+            3,
+            7,
+            8
+          ],
+          "first": {
+            "published": 1,
+            "cold": 1,
+            "peer": 3
+          }
+        }
+      }
+    },
+    {
+      "model": "InternVL2-40B",
+      "questions": 501,
+      "fragile": 430,
+      "methods": {
+        "published": [
+          {
+            "detected": 291,
+            "probes": 501
+          },
+          {
+            "detected": 354,
+            "probes": 711
+          },
+          {
+            "detected": 377,
+            "probes": 858
+          },
+          {
+            "detected": 395,
+            "probes": 982
+          },
+          {
+            "detected": 403,
+            "probes": 1088
+          },
+          {
+            "detected": 412,
+            "probes": 1186
+          },
+          {
+            "detected": 418,
+            "probes": 1275
+          },
+          {
+            "detected": 423,
+            "probes": 1358
+          },
+          {
+            "detected": 428,
+            "probes": 1436
+          },
+          {
+            "detected": 430,
+            "probes": 1509
+          }
+        ],
+        "cold": [
+          {
+            "detected": 284,
+            "probes": 501
+          },
+          {
+            "detected": 341,
+            "probes": 718
+          },
+          {
+            "detected": 376,
+            "probes": 878
+          },
+          {
+            "detected": 391,
+            "probes": 1003
+          },
+          {
+            "detected": 400,
+            "probes": 1113
+          },
+          {
+            "detected": 410,
+            "probes": 1214
+          },
+          {
+            "detected": 413,
+            "probes": 1305
+          },
+          {
+            "detected": 421,
+            "probes": 1393
+          },
+          {
+            "detected": 426,
+            "probes": 1473
+          },
+          {
+            "detected": 430,
+            "probes": 1548
+          }
+        ],
+        "peer": [
+          {
+            "detected": 351,
+            "probes": 501
+          },
+          {
+            "detected": 385,
+            "probes": 651
+          },
+          {
+            "detected": 394,
+            "probes": 767
+          },
+          {
+            "detected": 404,
+            "probes": 874
+          },
+          {
+            "detected": 411,
+            "probes": 971
+          },
+          {
+            "detected": 418,
+            "probes": 1061
+          },
+          {
+            "detected": 422,
+            "probes": 1144
+          },
+          {
+            "detected": 424,
+            "probes": 1223
+          },
+          {
+            "detected": 427,
+            "probes": 1300
+          },
+          {
+            "detected": 430,
+            "probes": 1374
+          }
+        ]
+      },
+      "examples": {
+        "later": {
+          "question": "Q2",
+          "peer_failures": [
+            7,
+            4,
+            4,
+            4,
+            2,
+            5,
+            5,
+            6,
+            5,
+            5
+          ],
+          "target_passed": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "order": [
+            1,
+            8,
+            9,
+            7,
+            6,
+            10,
+            3,
+            4,
+            2,
+            5
+          ],
+          "first": {
+            "published": 2,
+            "cold": 8,
+            "peer": 9
+          }
+        },
+        "earlier": {
+          "question": "Q3",
+          "peer_failures": [
+            6,
+            6,
+            5,
+            7,
+            7,
+            5,
+            7,
+            6,
+            4,
+            7
+          ],
+          "target_passed": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true,
+            false
+          ],
+          "order": [
+            5,
+            7,
+            10,
+            4,
+            8,
+            2,
+            1,
+            3,
+            6,
+            9
+          ],
+          "first": {
+            "published": 5,
+            "cold": 2,
+            "peer": 1
+          }
+        }
+      }
+    },
+    {
+      "model": "InternVL2-76B",
+      "questions": 501,
+      "fragile": 378,
+      "methods": {
+        "published": [
+          {
+            "detected": 224,
+            "probes": 501
+          },
+          {
+            "detected": 280,
+            "probes": 778
+          },
+          {
+            "detected": 313,
+            "probes": 999
+          },
+          {
+            "detected": 338,
+            "probes": 1187
+          },
+          {
+            "detected": 346,
+            "probes": 1350
+          },
+          {
+            "detected": 355,
+            "probes": 1505
+          },
+          {
+            "detected": 364,
+            "probes": 1651
+          },
+          {
+            "detected": 375,
+            "probes": 1788
+          },
+          {
+            "detected": 377,
+            "probes": 1914
+          },
+          {
+            "detected": 378,
+            "probes": 2038
+          }
+        ],
+        "cold": [
+          {
+            "detected": 235,
+            "probes": 501
+          },
+          {
+            "detected": 282,
+            "probes": 767
+          },
+          {
+            "detected": 308,
+            "probes": 986
+          },
+          {
+            "detected": 336,
+            "probes": 1179
+          },
+          {
+            "detected": 349,
+            "probes": 1344
+          },
+          {
+            "detected": 358,
+            "probes": 1496
+          },
+          {
+            "detected": 363,
+            "probes": 1639
+          },
+          {
+            "detected": 369,
+            "probes": 1777
+          },
+          {
+            "detected": 374,
+            "probes": 1909
+          },
+          {
+            "detected": 378,
+            "probes": 2036
+          }
+        ],
+        "peer": [
+          {
+            "detected": 290,
+            "probes": 501
+          },
+          {
+            "detected": 329,
+            "probes": 712
+          },
+          {
+            "detected": 343,
+            "probes": 884
+          },
+          {
+            "detected": 354,
+            "probes": 1042
+          },
+          {
+            "detected": 361,
+            "probes": 1189
+          },
+          {
+            "detected": 370,
+            "probes": 1329
+          },
+          {
+            "detected": 373,
+            "probes": 1460
+          },
+          {
+            "detected": 374,
+            "probes": 1588
+          },
+          {
+            "detected": 376,
+            "probes": 1715
+          },
+          {
+            "detected": 378,
+            "probes": 1840
+          }
+        ]
+      },
+      "examples": {
+        "later": {
+          "question": "Q2",
+          "peer_failures": [
+            7,
+            5,
+            4,
+            4,
+            2,
+            5,
+            4,
+            6,
+            5,
+            5
+          ],
+          "target_passed": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "order": [
+            1,
+            8,
+            9,
+            2,
+            10,
+            6,
+            3,
+            4,
+            7,
+            5
+          ],
+          "first": {
+            "published": 7,
+            "cold": 9,
+            "peer": 9
+          }
+        },
+        "earlier": {
+          "question": "Q8",
+          "peer_failures": [
+            8,
+            7,
+            8,
+            12,
+            9,
+            7,
+            10,
+            12,
+            8,
+            11
+          ],
+          "target_passed": [
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "order": [
+            8,
+            4,
+            10,
+            7,
+            5,
+            3,
+            9,
+            1,
+            6,
+            2
+          ],
+          "first": {
+            "published": 3,
+            "cold": 1,
+            "peer": 1
+          }
+        }
+      }
+    },
+    {
+      "model": "InternVL2-8B",
+      "questions": 501,
+      "fragile": 449,
+      "methods": {
+        "published": [
+          {
+            "detected": 301,
+            "probes": 501
+          },
+          {
+            "detected": 361,
+            "probes": 701
+          },
+          {
+            "detected": 388,
+            "probes": 841
+          },
+          {
+            "detected": 403,
+            "probes": 954
+          },
+          {
+            "detected": 412,
+            "probes": 1052
+          },
+          {
+            "detected": 427,
+            "probes": 1141
+          },
+          {
+            "detected": 431,
+            "probes": 1215
+          },
+          {
+            "detected": 439,
+            "probes": 1285
+          },
+          {
+            "detected": 444,
+            "probes": 1347
+          },
+          {
+            "detected": 449,
+            "probes": 1404
+          }
+        ],
+        "cold": [
+          {
+            "detected": 300,
+            "probes": 501
+          },
+          {
+            "detected": 361,
+            "probes": 702
+          },
+          {
+            "detected": 397,
+            "probes": 842
+          },
+          {
+            "detected": 410,
+            "probes": 946
+          },
+          {
+            "detected": 422,
+            "probes": 1037
+          },
+          {
+            "detected": 431,
+            "probes": 1116
+          },
+          {
+            "detected": 436,
+            "probes": 1186
+          },
+          {
+            "detected": 440,
+            "probes": 1251
+          },
+          {
+            "detected": 447,
+            "probes": 1312
+          },
+          {
+            "detected": 449,
+            "probes": 1366
+          }
+        ],
+        "peer": [
+          {
+            "detected": 348,
+            "probes": 501
+          },
+          {
+            "detected": 393,
+            "probes": 654
+          },
+          {
+            "detected": 408,
+            "probes": 762
+          },
+          {
+            "detected": 425,
+            "probes": 855
+          },
+          {
+            "detected": 431,
+            "probes": 931
+          },
+          {
+            "detected": 434,
+            "probes": 1001
+          },
+          {
+            "detected": 443,
+            "probes": 1068
+          },
+          {
+            "detected": 444,
+            "probes": 1126
+          },
+          {
+            "detected": 447,
+            "probes": 1183
+          },
+          {
+            "detected": 449,
+            "probes": 1237
+          }
+        ]
+      },
+      "examples": {
+        "later": {
+          "question": "Q4",
+          "peer_failures": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            3,
+            4,
+            4,
+            4
+          ],
+          "target_passed": [
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "order": [
+            5,
+            3,
+            8,
+            10,
+            4,
+            9,
+            2,
+            6,
+            1,
+            7
+          ],
+          "first": {
+            "published": 1,
+            "cold": 10,
+            "peer": 9
+          }
+        },
+        "earlier": {
+          "question": "Q14",
+          "peer_failures": [
+            8,
+            6,
+            11,
+            8,
+            6,
+            6,
+            6,
+            10,
+            11,
+            10
+          ],
+          "target_passed": [
+            true,
+            false,
+            false,
+            true,
+            false,
+            true,
+            false,
+            false,
+            false,
+            false
+          ],
+          "order": [
+            3,
+            9,
+            8,
+            10,
+            4,
+            1,
+            5,
+            2,
+            6,
+            7
+          ],
+          "first": {
+            "published": 2,
+            "cold": 1,
+            "peer": 1
+          }
+        }
+      }
+    },
+    {
+      "model": "Qwen2-VL-72B",
+      "questions": 501,
+      "fragile": 358,
+      "methods": {
+        "published": [
+          {
+            "detected": 225,
+            "probes": 501
+          },
+          {
+            "detected": 272,
+            "probes": 777
+          },
+          {
+            "detected": 305,
+            "probes": 1006
+          },
+          {
+            "detected": 329,
+            "probes": 1202
+          },
+          {
+            "detected": 337,
+            "probes": 1374
+          },
+          {
+            "detected": 343,
+            "probes": 1538
+          },
+          {
+            "detected": 348,
+            "probes": 1696
+          },
+          {
+            "detected": 350,
+            "probes": 1849
+          },
+          {
+            "detected": 355,
+            "probes": 2000
+          },
+          {
+            "detected": 358,
+            "probes": 2146
+          }
+        ],
+        "cold": [
+          {
+            "detected": 227,
+            "probes": 501
+          },
+          {
+            "detected": 290,
+            "probes": 775
+          },
+          {
+            "detected": 315,
+            "probes": 986
+          },
+          {
+            "detected": 327,
+            "probes": 1172
+          },
+          {
+            "detected": 337,
+            "probes": 1346
+          },
+          {
+            "detected": 345,
+            "probes": 1510
+          },
+          {
+            "detected": 350,
+            "probes": 1666
+          },
+          {
+            "detected": 353,
+            "probes": 1817
+          },
+          {
+            "detected": 356,
+            "probes": 1965
+          },
+          {
+            "detected": 358,
+            "probes": 2110
+          }
+        ],
+        "peer": [
+          {
+            "detected": 279,
+            "probes": 501
+          },
+          {
+            "detected": 317,
+            "probes": 723
+          },
+          {
+            "detected": 330,
+            "probes": 907
+          },
+          {
+            "detected": 338,
+            "probes": 1078
+          },
+          {
+            "detected": 347,
+            "probes": 1241
+          },
+          {
+            "detected": 348,
+            "probes": 1395
+          },
+          {
+            "detected": 353,
+            "probes": 1548
+          },
+          {
+            "detected": 356,
+            "probes": 1696
+          },
+          {
+            "detected": 356,
+            "probes": 1841
+          },
+          {
+            "detected": 358,
+            "probes": 1986
+          }
+        ]
+      },
+      "examples": {
+        "later": {
+          "question": "Q16",
+          "peer_failures": [
+            8,
+            5,
+            7,
+            7,
+            6,
+            7,
+            7,
+            7,
+            8,
+            6
+          ],
+          "target_passed": [
+            false,
+            false,
+            true,
+            false,
+            true,
+            false,
+            true,
+            false,
+            true,
+            true
+          ],
+          "order": [
+            9,
+            1,
+            3,
+            4,
+            8,
+            7,
+            6,
+            5,
+            10,
+            2
+          ],
+          "first": {
+            "published": 1,
+            "cold": 2,
+            "peer": 2
+          }
+        },
+        "earlier": {
+          "question": "Q18",
+          "peer_failures": [
+            9,
+            9,
+            12,
+            9,
+            10,
+            8,
+            8,
+            6,
+            8,
+            6
+          ],
+          "target_passed": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "order": [
+            3,
+            5,
+            4,
+            2,
+            1,
+            9,
+            7,
+            6,
+            8,
+            10
+          ],
+          "first": {
+            "published": 3,
+            "cold": 1,
+            "peer": 1
+          }
+        }
+      }
+    },
+    {
+      "model": "Qwen2-VL-7B",
+      "questions": 501,
+      "fragile": 432,
+      "methods": {
+        "published": [
+          {
+            "detected": 289,
+            "probes": 501
+          },
+          {
+            "detected": 350,
+            "probes": 713
+          },
+          {
+            "detected": 383,
+            "probes": 864
+          },
+          {
+            "detected": 398,
+            "probes": 982
+          },
+          {
+            "detected": 410,
+            "probes": 1085
+          },
+          {
+            "detected": 415,
+            "probes": 1176
+          },
+          {
+            "detected": 421,
+            "probes": 1262
+          },
+          {
+            "detected": 426,
+            "probes": 1342
+          },
+          {
+            "detected": 429,
+            "probes": 1417
+          },
+          {
+            "detected": 432,
+            "probes": 1489
+          }
+        ],
+        "cold": [
+          {
+            "detected": 285,
+            "probes": 501
+          },
+          {
+            "detected": 354,
+            "probes": 717
+          },
+          {
+            "detected": 383,
+            "probes": 864
+          },
+          {
+            "detected": 396,
+            "probes": 982
+          },
+          {
+            "detected": 408,
+            "probes": 1087
+          },
+          {
+            "detected": 413,
+            "probes": 1180
+          },
+          {
+            "detected": 421,
+            "probes": 1268
+          },
+          {
+            "detected": 428,
+            "probes": 1348
+          },
+          {
+            "detected": 430,
+            "probes": 1421
+          },
+          {
+            "detected": 432,
+            "probes": 1492
+          }
+        ],
+        "peer": [
+          {
+            "detected": 339,
+            "probes": 501
+          },
+          {
+            "detected": 374,
+            "probes": 663
+          },
+          {
+            "detected": 397,
+            "probes": 790
+          },
+          {
+            "detected": 414,
+            "probes": 894
+          },
+          {
+            "detected": 417,
+            "probes": 981
+          },
+          {
+            "detected": 421,
+            "probes": 1065
+          },
+          {
+            "detected": 425,
+            "probes": 1145
+          },
+          {
+            "detected": 426,
+            "probes": 1221
+          },
+          {
+            "detected": 430,
+            "probes": 1296
+          },
+          {
+            "detected": 432,
+            "probes": 1367
+          }
+        ]
+      },
+      "examples": {
+        "later": {
+          "question": "Q3",
+          "peer_failures": [
+            5,
+            5,
+            4,
+            6,
+            7,
+            5,
+            6,
+            6,
+            3,
+            8
+          ],
+          "target_passed": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            false,
+            true,
+            false,
+            true
+          ],
+          "order": [
+            10,
+            5,
+            7,
+            8,
+            4,
+            2,
+            6,
+            1,
+            3,
+            9
+          ],
+          "first": {
+            "published": 1,
+            "cold": 1,
+            "peer": 2
+          }
+        },
+        "earlier": {
+          "question": "Q13",
+          "peer_failures": [
+            9,
+            9,
+            8,
+            8,
+            8,
+            9,
+            8,
+            8,
+            8,
+            9
+          ],
+          "target_passed": [
+            true,
+            false,
+            true,
+            false,
+            true,
+            false,
+            true,
+            true,
+            false,
+            false
+          ],
+          "order": [
+            10,
+            2,
+            6,
+            1,
+            5,
+            3,
+            9,
+            7,
+            8,
+            4
+          ],
+          "first": {
+            "published": 2,
+            "cold": 3,
+            "peer": 1
+          }
+        }
+      }
+    },
+    {
+      "model": "Claude-3.5",
+      "questions": 501,
+      "fragile": 322,
+      "methods": {
+        "published": [
+          {
+            "detected": 173,
+            "probes": 501
+          },
+          {
+            "detected": 224,
+            "probes": 829
+          },
+          {
+            "detected": 259,
+            "probes": 1106
+          },
+          {
+            "detected": 282,
+            "probes": 1348
+          },
+          {
+            "detected": 295,
+            "probes": 1567
+          },
+          {
+            "detected": 302,
+            "probes": 1773
+          },
+          {
+            "detected": 310,
+            "probes": 1972
+          },
+          {
+            "detected": 317,
+            "probes": 2163
+          },
+          {
+            "detected": 318,
+            "probes": 2347
+          },
+          {
+            "detected": 322,
+            "probes": 2530
+          }
+        ],
+        "cold": [
+          {
+            "detected": 175,
+            "probes": 501
+          },
+          {
+            "detected": 236,
+            "probes": 827
+          },
+          {
+            "detected": 258,
+            "probes": 1092
+          },
+          {
+            "detected": 281,
+            "probes": 1335
+          },
+          {
+            "detected": 295,
+            "probes": 1555
+          },
+          {
+            "detected": 300,
+            "probes": 1761
+          },
+          {
+            "detected": 306,
+            "probes": 1962
+          },
+          {
+            "detected": 313,
+            "probes": 2157
+          },
+          {
+            "detected": 318,
+            "probes": 2345
+          },
+          {
+            "detected": 322,
+            "probes": 2528
+          }
+        ],
+        "peer": [
+          {
+            "detected": 207,
+            "probes": 501
+          },
+          {
+            "detected": 249,
+            "probes": 795
+          },
+          {
+            "detected": 275,
+            "probes": 1047
+          },
+          {
+            "detected": 292,
+            "probes": 1273
+          },
+          {
+            "detected": 300,
+            "probes": 1482
+          },
+          {
+            "detected": 309,
+            "probes": 1683
+          },
+          {
+            "detected": 314,
+            "probes": 1875
+          },
+          {
+            "detected": 316,
+            "probes": 2062
+          },
+          {
+            "detected": 319,
+            "probes": 2247
+          },
+          {
+            "detected": 322,
+            "probes": 2429
+          }
+        ]
+      },
+      "examples": {
+        "earlier": {
+          "question": "Q3",
+          "peer_failures": [
+            6,
+            6,
+            5,
+            7,
+            8,
+            5,
+            6,
+            6,
+            4,
+            7
+          ],
+          "target_passed": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            true,
+            true,
+            false
+          ],
+          "order": [
+            5,
+            10,
+            4,
+            7,
+            8,
+            2,
+            1,
+            3,
+            6,
+            9
+          ],
+          "first": {
+            "published": 7,
+            "cold": 3,
+            "peer": 2
+          }
+        },
+        "later": {
+          "question": "Q13",
+          "peer_failures": [
+            9,
+            9,
+            8,
+            9,
+            8,
+            9,
+            8,
+            8,
+            9,
+            10
+          ],
+          "target_passed": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "order": [
+            10,
+            9,
+            4,
+            2,
+            6,
+            1,
+            5,
+            3,
+            7,
+            8
+          ],
+          "first": {
+            "published": 2,
+            "cold": 8,
+            "peer": 4
+          }
+        }
+      }
+    },
+    {
+      "model": "DeepSeek-VL-7B-chat",
+      "questions": 501,
+      "fragile": 480,
+      "methods": {
+        "published": [
+          {
+            "detected": 389,
+            "probes": 501
+          },
+          {
+            "detected": 439,
+            "probes": 613
+          },
+          {
+            "detected": 454,
+            "probes": 675
+          },
+          {
+            "detected": 465,
+            "probes": 722
+          },
+          {
+            "detected": 471,
+            "probes": 758
+          },
+          {
+            "detected": 473,
+            "probes": 788
+          },
+          {
+            "detected": 476,
+            "probes": 816
+          },
+          {
+            "detected": 477,
+            "probes": 841
+          },
+          {
+            "detected": 478,
+            "probes": 865
+          },
+          {
+            "detected": 480,
+            "probes": 888
+          }
+        ],
+        "cold": [
+          {
+            "detected": 392,
+            "probes": 501
+          },
+          {
+            "detected": 430,
+            "probes": 610
+          },
+          {
+            "detected": 452,
+            "probes": 681
+          },
+          {
+            "detected": 462,
+            "probes": 730
+          },
+          {
+            "detected": 465,
+            "probes": 769
+          },
+          {
+            "detected": 471,
+            "probes": 805
+          },
+          {
+            "detected": 472,
+            "probes": 835
+          },
+          {
+            "detected": 476,
+            "probes": 864
+          },
+          {
+            "detected": 479,
+            "probes": 889
+          },
+          {
+            "detected": 480,
+            "probes": 911
+          }
+        ],
+        "peer": [
+          {
+            "detected": 406,
+            "probes": 501
+          },
+          {
+            "detected": 441,
+            "probes": 596
+          },
+          {
+            "detected": 450,
+            "probes": 656
+          },
+          {
+            "detected": 463,
+            "probes": 707
+          },
+          {
+            "detected": 468,
+            "probes": 745
+          },
+          {
+            "detected": 470,
+            "probes": 778
+          },
+          {
+            "detected": 473,
+            "probes": 809
+          },
+          {
+            "detected": 476,
+            "probes": 837
+          },
+          {
+            "detected": 477,
+            "probes": 862
+          },
+          {
+            "detected": 480,
+            "probes": 886
+          }
+        ]
+      },
+      "examples": {
+        "later": {
+          "question": "Q1",
+          "peer_failures": [
+            13,
+            7,
+            13,
+            8,
+            7,
+            13,
+            13,
+            8,
+            13,
+            12
+          ],
+          "target_passed": [
+            false,
+            true,
+            true,
+            false,
+            false,
+            false,
+            true,
+            false,
+            false,
+            true
+          ],
+          "order": [
+            3,
+            9,
+            7,
+            1,
+            6,
+            10,
+            4,
+            8,
+            5,
+            2
+          ],
+          "first": {
+            "published": 1,
+            "cold": 1,
+            "peer": 2
+          }
+        },
+        "earlier": {
+          "question": "Q5",
+          "peer_failures": [
+            9,
+            6,
+            0,
+            0,
+            2,
+            0,
+            2,
+            4,
+            1,
+            1
+          ],
+          "target_passed": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "order": [
+            1,
+            2,
+            8,
+            5,
+            7,
+            9,
+            10,
+            3,
+            4,
+            6
+          ],
+          "first": {
+            "published": 7,
+            "cold": 9,
+            "peer": 5
+          }
+        }
+      }
+    },
+    {
+      "model": "Llama-3.2-90B",
+      "questions": 501,
+      "fragile": 436,
+      "methods": {
+        "published": [
+          {
+            "detected": 286,
+            "probes": 501
+          },
+          {
+            "detected": 340,
+            "probes": 716
+          },
+          {
+            "detected": 373,
+            "probes": 877
+          },
+          {
+            "detected": 390,
+            "probes": 1005
+          },
+          {
+            "detected": 411,
+            "probes": 1116
+          },
+          {
+            "detected": 417,
+            "probes": 1206
+          },
+          {
+            "detected": 424,
+            "probes": 1290
+          },
+          {
+            "detected": 426,
+            "probes": 1367
+          },
+          {
+            "detected": 432,
+            "probes": 1442
+          },
+          {
+            "detected": 436,
+            "probes": 1511
+          }
+        ],
+        "cold": [
+          {
+            "detected": 276,
+            "probes": 501
+          },
+          {
+            "detected": 351,
+            "probes": 726
+          },
+          {
+            "detected": 374,
+            "probes": 876
+          },
+          {
+            "detected": 394,
+            "probes": 1003
+          },
+          {
+            "detected": 412,
+            "probes": 1110
+          },
+          {
+            "detected": 421,
+            "probes": 1199
+          },
+          {
+            "detected": 423,
+            "probes": 1279
+          },
+          {
+            "detected": 427,
+            "probes": 1357
+          },
+          {
+            "detected": 432,
+            "probes": 1431
+          },
+          {
+            "detected": 436,
+            "probes": 1500
+          }
+        ],
+        "peer": [
+          {
+            "detected": 325,
+            "probes": 501
+          },
+          {
+            "detected": 364,
+            "probes": 677
+          },
+          {
+            "detected": 389,
+            "probes": 814
+          },
+          {
+            "detected": 399,
+            "probes": 926
+          },
+          {
+            "detected": 411,
+            "probes": 1028
+          },
+          {
+            "detected": 420,
+            "probes": 1118
+          },
+          {
+            "detected": 424,
+            "probes": 1199
+          },
+          {
+            "detected": 432,
+            "probes": 1276
+          },
+          {
+            "detected": 435,
+            "probes": 1345
+          },
+          {
+            "detected": 436,
+            "probes": 1411
+          }
+        ]
+      },
+      "examples": {
+        "earlier": {
+          "question": "Q5",
+          "peer_failures": [
+            9,
+            6,
+            0,
+            0,
+            2,
+            0,
+            2,
+            4,
+            1,
+            1
+          ],
+          "target_passed": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "order": [
+            1,
+            2,
+            8,
+            5,
+            7,
+            9,
+            10,
+            3,
+            4,
+            6
+          ],
+          "first": {
+            "published": 7,
+            "cold": 8,
+            "peer": 5
+          }
+        },
+        "later": {
+          "question": "Q16",
+          "peer_failures": [
+            9,
+            6,
+            6,
+            8,
+            6,
+            8,
+            6,
+            8,
+            7,
+            6
+          ],
+          "target_passed": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            true,
+            false,
+            true,
+            false,
+            true
+          ],
+          "order": [
+            1,
+            4,
+            8,
+            6,
+            9,
+            3,
+            5,
+            10,
+            7,
+            2
+          ],
+          "first": {
+            "published": 3,
+            "cold": 1,
+            "peer": 5
+          }
+        }
+      }
+    },
+    {
+      "model": "LLaVA-v1.5-7B",
+      "questions": 501,
+      "fragile": 492,
+      "methods": {
+        "published": [
+          {
+            "detected": 413,
+            "probes": 501
+          },
+          {
+            "detected": 456,
+            "probes": 589
+          },
+          {
+            "detected": 472,
+            "probes": 634
+          },
+          {
+            "detected": 475,
+            "probes": 663
+          },
+          {
+            "detected": 482,
+            "probes": 689
+          },
+          {
+            "detected": 485,
+            "probes": 708
+          },
+          {
+            "detected": 490,
+            "probes": 724
+          },
+          {
+            "detected": 492,
+            "probes": 735
+          },
+          {
+            "detected": 492,
+            "probes": 744
+          },
+          {
+            "detected": 492,
+            "probes": 753
+          }
+        ],
+        "cold": [
+          {
+            "detected": 409,
+            "probes": 501
+          },
+          {
+            "detected": 459,
+            "probes": 593
+          },
+          {
+            "detected": 473,
+            "probes": 635
+          },
+          {
+            "detected": 479,
+            "probes": 663
+          },
+          {
+            "detected": 484,
+            "probes": 685
+          },
+          {
+            "detected": 485,
+            "probes": 702
+          },
+          {
+            "detected": 487,
+            "probes": 718
+          },
+          {
+            "detected": 490,
+            "probes": 732
+          },
+          {
+            "detected": 491,
+            "probes": 743
+          },
+          {
+            "detected": 492,
+            "probes": 753
+          }
+        ],
+        "peer": [
+          {
+            "detected": 427,
+            "probes": 501
+          },
+          {
+            "detected": 453,
+            "probes": 575
+          },
+          {
+            "detected": 473,
+            "probes": 623
+          },
+          {
+            "detected": 480,
+            "probes": 651
+          },
+          {
+            "detected": 484,
+            "probes": 672
+          },
+          {
+            "detected": 487,
+            "probes": 689
+          },
+          {
+            "detected": 487,
+            "probes": 703
+          },
+          {
+            "detected": 489,
+            "probes": 717
+          },
+          {
+            "detected": 490,
+            "probes": 729
+          },
+          {
+            "detected": 492,
+            "probes": 740
+          }
+        ]
+      },
+      "examples": {
+        "earlier": {
+          "question": "Q14",
+          "peer_failures": [
+            8,
+            6,
+            11,
+            8,
+            6,
+            6,
+            6,
+            10,
+            11,
+            10
+          ],
+          "target_passed": [
+            true,
+            false,
+            false,
+            true,
+            false,
+            true,
+            false,
+            false,
+            false,
+            false
+          ],
+          "order": [
+            3,
+            9,
+            10,
+            8,
+            4,
+            1,
+            5,
+            2,
+            6,
+            7
+          ],
+          "first": {
+            "published": 2,
+            "cold": 1,
+            "peer": 1
+          }
+        },
+        "later": {
+          "question": "Q23",
+          "peer_failures": [
+            10,
+            9,
+            7,
+            12,
+            8,
+            11,
+            8,
+            10,
+            11,
+            13
+          ],
+          "target_passed": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "order": [
+            10,
+            4,
+            9,
+            6,
+            8,
+            1,
+            2,
+            5,
+            7,
+            3
+          ],
+          "first": {
+            "published": 1,
+            "cold": 1,
+            "peer": 2
+          }
+        }
+      }
+    },
+    {
+      "model": "LLaVA-v1.6-34B",
+      "questions": 501,
+      "fragile": 471,
+      "methods": {
+        "published": [
+          {
+            "detected": 368,
+            "probes": 501
+          },
+          {
+            "detected": 414,
+            "probes": 634
+          },
+          {
+            "detected": 438,
+            "probes": 721
+          },
+          {
+            "detected": 449,
+            "probes": 784
+          },
+          {
+            "detected": 459,
+            "probes": 836
+          },
+          {
+            "detected": 463,
+            "probes": 878
+          },
+          {
+            "detected": 466,
+            "probes": 916
+          },
+          {
+            "detected": 469,
+            "probes": 951
+          },
+          {
+            "detected": 470,
+            "probes": 983
+          },
+          {
+            "detected": 471,
+            "probes": 1014
+          }
+        ],
+        "cold": [
+          {
+            "detected": 374,
+            "probes": 501
+          },
+          {
+            "detected": 420,
+            "probes": 628
+          },
+          {
+            "detected": 443,
+            "probes": 709
+          },
+          {
+            "detected": 455,
+            "probes": 767
+          },
+          {
+            "detected": 461,
+            "probes": 813
+          },
+          {
+            "detected": 464,
+            "probes": 853
+          },
+          {
+            "detected": 466,
+            "probes": 890
+          },
+          {
+            "detected": 467,
+            "probes": 925
+          },
+          {
+            "detected": 468,
+            "probes": 959
+          },
+          {
+            "detected": 471,
+            "probes": 992
+          }
+        ],
+        "peer": [
+          {
+            "detected": 390,
+            "probes": 501
+          },
+          {
+            "detected": 422,
+            "probes": 612
+          },
+          {
+            "detected": 444,
+            "probes": 691
+          },
+          {
+            "detected": 460,
+            "probes": 748
+          },
+          {
+            "detected": 463,
+            "probes": 789
+          },
+          {
+            "detected": 466,
+            "probes": 827
+          },
+          {
+            "detected": 469,
+            "probes": 862
+          },
+          {
+            "detected": 470,
+            "probes": 894
+          },
+          {
+            "detected": 471,
+            "probes": 925
+          },
+          {
+            "detected": 471,
+            "probes": 955
+          }
+        ]
+      },
+      "examples": {
+        "earlier": {
+          "question": "Q3",
+          "peer_failures": [
+            6,
+            6,
+            4,
+            6,
+            7,
+            5,
+            6,
+            5,
+            3,
+            8
+          ],
+          "target_passed": [
+            true,
+            true,
+            false,
+            false,
+            false,
+            true,
+            false,
+            false,
+            false,
+            true
+          ],
+          "order": [
+            10,
+            5,
+            7,
+            4,
+            2,
+            1,
+            8,
+            6,
+            3,
+            9
+          ],
+          "first": {
+            "published": 3,
+            "cold": 1,
+            "peer": 2
+          }
+        },
+        "later": {
+          "question": "Q13",
+          "peer_failures": [
+            8,
+            9,
+            7,
+            8,
+            8,
+            9,
+            8,
+            7,
+            9,
+            9
+          ],
+          "target_passed": [
+            false,
+            false,
+            false,
+            false,
+            true,
+            false,
+            true,
+            false,
+            true,
+            false
+          ],
+          "order": [
+            9,
+            10,
+            2,
+            6,
+            5,
+            7,
+            4,
+            1,
+            3,
+            8
+          ],
+          "first": {
+            "published": 1,
+            "cold": 2,
+            "peer": 2
+          }
+        }
+      }
+    },
+    {
+      "model": "LLaVA-v1.6-vicuna-13B",
+      "questions": 501,
+      "fragile": 487,
+      "methods": {
+        "published": [
+          {
+            "detected": 389,
+            "probes": 501
+          },
+          {
+            "detected": 440,
+            "probes": 613
+          },
+          {
+            "detected": 460,
+            "probes": 674
+          },
+          {
+            "detected": 476,
+            "probes": 715
+          },
+          {
+            "detected": 479,
+            "probes": 740
+          },
+          {
+            "detected": 482,
+            "probes": 762
+          },
+          {
+            "detected": 485,
+            "probes": 781
+          },
+          {
+            "detected": 486,
+            "probes": 797
+          },
+          {
+            "detected": 486,
+            "probes": 812
+          },
+          {
+            "detected": 487,
+            "probes": 827
+          }
+        ],
+        "cold": [
+          {
+            "detected": 413,
+            "probes": 501
+          },
+          {
+            "detected": 457,
+            "probes": 589
+          },
+          {
+            "detected": 468,
+            "probes": 633
+          },
+          {
+            "detected": 474,
+            "probes": 666
+          },
+          {
+            "detected": 476,
+            "probes": 693
+          },
+          {
+            "detected": 479,
+            "probes": 718
+          },
+          {
+            "detected": 481,
+            "probes": 740
+          },
+          {
+            "detected": 484,
+            "probes": 760
+          },
+          {
+            "detected": 486,
+            "probes": 777
+          },
+          {
+            "detected": 487,
+            "probes": 792
+          }
+        ],
+        "peer": [
+          {
+            "detected": 412,
+            "probes": 501
+          },
+          {
+            "detected": 445,
+            "probes": 590
+          },
+          {
+            "detected": 459,
+            "probes": 646
+          },
+          {
+            "detected": 468,
+            "probes": 688
+          },
+          {
+            "detected": 475,
+            "probes": 721
+          },
+          {
+            "detected": 479,
+            "probes": 747
+          },
+          {
+            "detected": 481,
+            "probes": 769
+          },
+          {
+            "detected": 482,
+            "probes": 789
+          },
+          {
+            "detected": 484,
+            "probes": 808
+          },
+          {
+            "detected": 487,
+            "probes": 825
+          }
+        ]
+      },
+      "examples": {
+        "earlier": {
+          "question": "Q9",
+          "peer_failures": [
+            1,
+            1,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "target_passed": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            true,
+            true,
+            true,
+            false,
+            false
+          ],
+          "order": [
+            3,
+            5,
+            8,
+            10,
+            2,
+            4,
+            6,
+            9,
+            7,
+            1
+          ],
+          "first": {
+            "published": 4,
+            "cold": 1,
+            "peer": 2
+          }
+        },
+        "later": {
+          "question": "Q30",
+          "peer_failures": [
+            2,
+            3,
+            0,
+            0,
+            10,
+            4,
+            10,
+            2,
+            2,
+            1
+          ],
+          "target_passed": [
+            false,
+            false,
+            true,
+            false,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "order": [
+            5,
+            7,
+            6,
+            2,
+            8,
+            9,
+            1,
+            10,
+            3,
+            4
+          ],
+          "first": {
+            "published": 1,
+            "cold": 3,
+            "peer": 4
+          }
+        }
+      }
+    }
+  ]
+}

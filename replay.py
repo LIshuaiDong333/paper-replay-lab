@@ -11,6 +11,7 @@ ROOT = Path(__file__).resolve().parent
 EXPERIMENTS = {
     "mvp": ("gui-grounding", "replay.py", "--out"),
     "dynamath": ("reasoning-eval", "replay.py", "--output"),
+    "audit": ("reasoning-eval", "variant_audit.py", "--output"),
     "diff": ("differential-attention", "reproduce.py", "--output"),
     "superbpe": ("superbpe", "reproduce.py", "--out"),
 }
@@ -22,10 +23,11 @@ def run(name, out, cache):
     with TemporaryDirectory(dir=out) as work:
         temp = Path(work) / "result.json"
         command = [sys.executable, str(source / script), output_arg, str(temp)]
-        command += ["--cache", str(cache / name)]
+        command += ["--cache", str(cache / ("dynamath" if name == "audit" else name))]
         subprocess.run(command, cwd=source, check=True)
         measurement = json.loads(temp.read_bytes())
-        snapshot = json.loads((source / "results.json").read_bytes())
+        snapshot_name = "audit-results.json" if name == "audit" else "results.json"
+        snapshot = json.loads((source / snapshot_name).read_bytes())
         matches = measurement == snapshot
         destination = out / (name + ".json")
         temp.replace(destination)

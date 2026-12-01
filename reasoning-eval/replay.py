@@ -49,27 +49,31 @@ def source_bytes(manifest, entry, cache, offline):
     return data
 
 
-def read_counts(data, expected_seeds=501):
+def read_flags(data, expected_seeds=501):
     reader = csv.DictReader(io.StringIO(data.decode("utf-8-sig"), newline=""))
     required = {"Question ID", "# of correct per question", *VARIANTS}
     if not required.issubset(reader.fieldnames or []):
         raise ValueError("Incomplete CSV header")
-    counts = {}
+    outcomes = {}
     for row in reader:
         seed = row["Question ID"]
         if not re.fullmatch(r"Q[1-9][0-9]*", seed or ""):
             continue  # The spreadsheets append empty rows and summary formulas.
-        if seed in counts:
+        if seed in outcomes:
             raise ValueError(f"Repeated seed: {seed}")
         flags = [row[key] for key in VARIANTS]
         if any(flag not in {"fail", "correct"} for flag in flags):
             raise ValueError(f"Unexpected verdict for {seed}")
-        counts[seed] = flags.count("correct")
-        if counts[seed] != int(row["# of correct per question"]):
+        outcomes[seed] = tuple(flag == "correct" for flag in flags)
+        if sum(outcomes[seed]) != int(row["# of correct per question"]):
             raise ValueError(f"Inconsistent upstream row total for {seed}")
-    if set(counts) != {f"Q{i}" for i in range(1, expected_seeds + 1)}:
+    if set(outcomes) != {f"Q{i}" for i in range(1, expected_seeds + 1)}:
         raise ValueError(f"Expected one row for each of {expected_seeds} seeds")
-    return list(counts.values())
+    return outcomes
+
+
+def read_counts(data, expected_seeds=501):
+    return [sum(row) for row in read_flags(data, expected_seeds).values()]
 
 
 def summarize(counts):
