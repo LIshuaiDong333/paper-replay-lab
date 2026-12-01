@@ -1,0 +1,32 @@
+{
+  "bpe": {
+    "url": "https://raw.githubusercontent.com/PythonNut/superbpe/bbd09768fc28a875cef48e6bdd66e3a17454628e/tokenizer_json/olmo2_p99_truncate_pretok_10G_200K/tokenizer.json",
+    "sha256": "533a360b76128dc50b9a32f7fcefe38d71be275ebb9f8b3acf9b19d9af2262f7",
+    "blob": "https://api.github.com/repos/PythonNut/superbpe/git/blobs/4a6bcefebc94912d0391a8dfe785f6d98533aa53"
+  },
+  "superbpe": {
+    "url": "https://raw.githubusercontent.com/PythonNut/superbpe/bbd09768fc28a875cef48e6bdd66e3a17454628e/tokenizer_json/olmo2_p99_truncate_10G_80K_extend_200K_mw4_colon/tokenizer.json",
+    "sha256": "0a9b5dda03c25cd1dbc2c44b48695694548f4a921b13b3a092c0e1be355cd608",
+    "blob": "https://api.github.com/repos/PythonNut/superbpe/git/blobs/d268ed46abeac186222e6a32bbddd0c9d865bc87"
+  },
+  "gutenberg": {
+    "url": "https://raw.githubusercontent.com/nltk/nltk_data/550b6625bcef1f2abff2ff770a5a0d272c9c6b2a/packages/corpora/gutenberg.zip",
+    "sha256": "2d3c3ab548c653944310f37f536443ec85d0a0ad855fcae217a0c9efdce2d611",
+    "blob": "https://api.github.com/repos/nltk/nltk_data/git/blobs/f99e4d857456daefc5ae075d10bdde5f57083a9c"
+  },
+  "controlflow": {
+    "url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/tutorial/controlflow.rst",
+    "sha256": "e5da06f2db7559a6539f9a8f48f3ceaa4395f82800160f48f8c4208f4be57c27",
+    "blob": "https://api.github.com/repos/python/cpython/git/blobs/fd765e58ff2485ec0b2c2d79372a2f92984d05ab"
+  },
+  "datastructures": {
+    "url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/tutorial/datastructures.rst",
+    "sha256": "3c2b7a87519b3e7b1513f5fbb12c9d37ba715c402a6bf032f1b584d555eb979b",
+    "blob": "https://api.github.com/repos/python/cpython/git/blobs/73f17adeea72decc1f8167bcd37b842b7e9dc80b"
+  },
+  "errors": {
+    "url": "https://raw.githubusercontent.com/python/cpython/60403a5409ff2c3f3b07dd2ca91a7a3e096839c7/Doc/tutorial/errors.rst",
+    "sha256": "c1d8deb184bce4aa005a03407d62312a774e38dd62ba73802e5e8ace030ae34e",
+    "blob": "https://api.github.com/repos/python/cpython/git/blobs/24fa01428fd0c081581fe4e0164229edc1446deb"
+  }
+}

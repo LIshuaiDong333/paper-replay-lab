@@ -1,0 +1,488 @@
+{
+  "commit": "598c3c3d732422d29580e9ecf8f2a7928a068fdd",
+  "models": [
+    {
+      "model": "GPT-4o",
+      "seeds": 501,
+      "verdicts": 5010,
+      "correct": 3173,
+      "perfect_seeds": 174,
+      "recomputed_pct": {
+        "average": 63.333333,
+        "all_ten": 34.730539,
+        "robustness": 54.837693
+      },
+      "all_k_pct": [
+        63.333333,
+        52.508317,
+        46.964405,
+        43.46545,
+        41.002123,
+        39.154073,
+        37.707917,
+        36.540253,
+        35.568862,
+        34.730539
+      ],
+      "paper_pct": {
+        "average": 63.7,
+        "all_ten": 34.7,
+        "robustness": 54.8
+      },
+      "display_delta_pp": {
+        "average": -0.4,
+        "all_ten": 0.0,
+        "robustness": 0.0
+      }
+    },
+    {
+      "model": "Gemini Pro 1.5",
+      "seeds": 501,
+      "verdicts": 5010,
+      "correct": 3026,
+      "perfect_seeds": 136,
+      "recomputed_pct": {
+        "average": 60.399202,
+        "all_ten": 27.145709,
+        "robustness": 44.94382
+      },
+      "all_k_pct": [
+        60.399202,
+        48.684853,
+        42.272122,
+        38.042011,
+        34.989545,
+        32.670849,
+        30.848303,
+        29.376802,
+        28.163673,
+        27.145709
+      ],
+      "paper_pct": {
+        "average": 60.5,
+        "all_ten": 26.9,
+        "robustness": 44.5
+      },
+      "display_delta_pp": {
+        "average": -0.1,
+        "all_ten": 0.2,
+        "robustness": 0.4
+      }
+    },
+    {
+      "model": "InternVL2-26B",
+      "seeds": 501,
+      "verdicts": 5010,
+      "correct": 2055,
+      "perfect_seeds": 72,
+      "recomputed_pct": {
+        "average": 41.017964,
+        "all_ten": 14.371257,
+        "robustness": 35.036496
+      },
+      "all_k_pct": [
+        41.017964,
+        28.582834,
+        23.087159,
+        20.062732,
+        18.179514,
+        16.901435,
+        15.981371,
+        15.293857,
+        14.770459,
+        14.371257
+      ],
+      "paper_pct": {
+        "average": 41.0,
+        "all_ten": 14.4,
+        "robustness": 35.0
+      },
+      "display_delta_pp": {
+        "average": 0.0,
+        "all_ten": 0.0,
+        "robustness": 0.0
+      }
+    },
+    {
+      "model": "InternVL2-40B",
+      "seeds": 501,
+      "verdicts": 5010,
+      "correct": 2097,
+      "perfect_seeds": 71,
+      "recomputed_pct": {
+        "average": 41.856287,
+        "all_ten": 14.171657,
+        "robustness": 33.857892
+      },
+      "all_k_pct": [
+        41.856287,
+        29.713906,
+        24.211577,
+        21.038875,
+        18.973165,
+        17.509742,
+        16.402196,
+        15.520071,
+        14.790419,
+        14.171657
+      ],
+      "paper_pct": {
+        "average": 41.8,
+        "all_ten": 14.2,
+        "robustness": 33.9
+      },
+      "display_delta_pp": {
+        "average": 0.1,
+        "all_ten": 0.0,
+        "robustness": 0.0
+      }
+    },
+    {
+      "model": "InternVL2-76B",
+      "seeds": 501,
+      "verdicts": 5010,
+      "correct": 2686,
+      "perfect_seeds": 123,
+      "recomputed_pct": {
+        "average": 53.612774,
+        "all_ten": 24.550898,
+        "robustness": 45.793001
+      },
+      "all_k_pct": [
+        53.612774,
+        42.177866,
+        36.482036,
+        32.982606,
+        30.576149,
+        28.795742,
+        27.408516,
+        26.285207,
+        25.349301,
+        24.550898
+      ],
+      "paper_pct": {
+        "average": 54.0,
+        "all_ten": 24.6,
+        "robustness": 45.8
+      },
+      "display_delta_pp": {
+        "average": -0.4,
+        "all_ten": 0.0,
+        "robustness": 0.0
+      }
+    },
+    {
+      "model": "InternVL2-8B",
+      "seeds": 501,
+      "verdicts": 5010,
+      "correct": 1971,
+      "perfect_seeds": 52,
+      "recomputed_pct": {
+        "average": 39.341317,
+        "all_ten": 10.379242,
+        "robustness": 26.382547
+      },
+      "all_k_pct": [
+        39.341317,
+        27.123531,
+        21.365602,
+        17.949815,
+        15.66391,
+        14.011976,
+        12.757818,
+        11.776447,
+        10.998004,
+        10.379242
+      ],
+      "paper_pct": {
+        "average": 39.7,
+        "all_ten": 10.4,
+        "robustness": 26.1
+      },
+      "display_delta_pp": {
+        "average": -0.4,
+        "all_ten": 0.0,
+        "robustness": 0.3
+      }
+    },
+    {
+      "model": "Qwen2-VL-72B",
+      "seeds": 501,
+      "verdicts": 5010,
+      "correct": 2761,
+      "perfect_seeds": 143,
+      "recomputed_pct": {
+        "average": 55.10978,
+        "all_ten": 28.542914,
+        "robustness": 51.792829
+      },
+      "all_k_pct": [
+        55.10978,
+        43.912176,
+        38.546241,
+        35.367361,
+        33.262047,
+        31.765041,
+        30.647039,
+        29.784875,
+        29.101796,
+        28.542914
+      ],
+      "paper_pct": {
+        "average": 55.1,
+        "all_ten": 28.3,
+        "robustness": 51.8
+      },
+      "display_delta_pp": {
+        "average": 0.0,
+        "all_ten": 0.2,
+        "robustness": 0.0
+      }
+    },
+    {
+      "model": "Qwen2-VL-7B",
+      "seeds": 501,
+      "verdicts": 5010,
+      "correct": 2111,
+      "perfect_seeds": 69,
+      "recomputed_pct": {
+        "average": 42.135729,
+        "all_ten": 13.772455,
+        "robustness": 32.685931
+      },
+      "all_k_pct": [
+        42.135729,
+        29.891328,
+        24.261477,
+        20.977093,
+        18.806831,
+        17.252162,
+        16.072854,
+        15.143047,
+        14.391218,
+        13.772455
+      ],
+      "paper_pct": {
+        "average": 42.1,
+        "all_ten": 13.8,
+        "robustness": 32.7
+      },
+      "display_delta_pp": {
+        "average": 0.0,
+        "all_ten": 0.0,
+        "robustness": 0.0
+      }
+    },
+    {
+      "model": "Claude-3.5",
+      "seeds": 501,
+      "verdicts": 5010,
+      "correct": 3248,
+      "perfect_seeds": 179,
+      "recomputed_pct": {
+        "average": 64.830339,
+        "all_ten": 35.728543,
+        "robustness": 55.110837
+      },
+      "all_k_pct": [
+        64.830339,
+        54.575294,
+        48.990353,
+        45.335995,
+        42.709818,
+        40.709058,
+        39.115103,
+        37.799956,
+        36.686627,
+        35.728543
+      ],
+      "paper_pct": {
+        "average": 64.8,
+        "all_ten": 35.3,
+        "robustness": 54.9
+      },
+      "display_delta_pp": {
+        "average": 0.0,
+        "all_ten": 0.4,
+        "robustness": 0.2
+      }
+    },
+    {
+      "model": "DeepSeek-VL-7B-chat",
+      "seeds": 501,
+      "verdicts": 5010,
+      "correct": 1083,
+      "perfect_seeds": 21,
+      "recomputed_pct": {
+        "average": 21.616766,
+        "all_ten": 4.191617,
+        "robustness": 19.390582
+      },
+      "all_k_pct": [
+        21.616766,
+        12.743402,
+        9.502661,
+        7.831005,
+        6.784843,
+        6.044102,
+        5.469062,
+        4.99002,
+        4.570858,
+        4.191617
+      ],
+      "paper_pct": {
+        "average": 21.5,
+        "all_ten": 4.2,
+        "robustness": 19.5
+      },
+      "display_delta_pp": {
+        "average": 0.1,
+        "all_ten": 0.0,
+        "robustness": -0.1
+      }
+    },
+    {
+      "model": "Llama-3.2-90B",
+      "seeds": 501,
+      "verdicts": 5010,
+      "correct": 2219,
+      "perfect_seeds": 65,
+      "recomputed_pct": {
+        "average": 44.291417,
+        "all_ten": 12.974052,
+        "robustness": 29.292474
+      },
+      "all_k_pct": [
+        44.291417,
+        31.625638,
+        25.535595,
+        21.872446,
+        19.368406,
+        17.509742,
+        16.051231,
+        14.859171,
+        13.852295,
+        12.974052
+      ],
+      "paper_pct": {
+        "average": 44,
+        "all_ten": 13.0,
+        "robustness": 29.5
+      },
+      "display_delta_pp": {
+        "average": 0.3,
+        "all_ten": 0.0,
+        "robustness": -0.2
+      }
+    },
+    {
+      "model": "LLaVA-v1.5-7B",
+      "seeds": 501,
+      "verdicts": 5010,
+      "correct": 821,
+      "perfect_seeds": 9,
+      "recomputed_pct": {
+        "average": 16.387226,
+        "all_ten": 1.796407,
+        "robustness": 10.962241
+      },
+      "all_k_pct": [
+        16.387226,
+        8.658239,
+        5.780106,
+        4.353198,
+        3.517568,
+        2.9712,
+        2.578177,
+        2.271014,
+        2.015968,
+        1.796407
+      ],
+      "paper_pct": {
+        "average": 16.6,
+        "all_ten": 1.8,
+        "robustness": 10.8
+      },
+      "display_delta_pp": {
+        "average": -0.2,
+        "all_ten": 0.0,
+        "robustness": 0.2
+      }
+    },
+    {
+      "model": "LLaVA-v1.6-34B",
+      "seeds": 501,
+      "verdicts": 5010,
+      "correct": 1362,
+      "perfect_seeds": 30,
+      "recomputed_pct": {
+        "average": 27.185629,
+        "all_ten": 5.988024,
+        "robustness": 22.026432
+      },
+      "all_k_pct": [
+        27.185629,
+        15.990242,
+        11.806387,
+        9.717707,
+        8.473529,
+        7.645661,
+        7.055888,
+        6.61344,
+        6.267465,
+        5.988024
+      ],
+      "paper_pct": {
+        "average": 27.1,
+        "all_ten": 6.0,
+        "robustness": 22.1
+      },
+      "display_delta_pp": {
+        "average": 0.1,
+        "all_ten": 0.0,
+        "robustness": -0.1
+      }
+    },
+    {
+      "model": "LLaVA-v1.6-vicuna-13B",
+      "seeds": 501,
+      "verdicts": 5010,
+      "correct": 984,
+      "perfect_seeds": 14,
+      "recomputed_pct": {
+        "average": 19.640719,
+        "all_ten": 2.794411,
+        "robustness": 14.227642
+      },
+      "all_k_pct": [
+        19.640719,
+        10.884897,
+        7.55988,
+        5.872065,
+        4.864081,
+        4.190666,
+        3.704258,
+        3.331116,
+        3.033932,
+        2.794411
+      ],
+      "paper_pct": {
+        "average": 19.8,
+        "all_ten": 2.8,
+        "robustness": 14.1
+      },
+      "display_delta_pp": {
+        "average": -0.2,
+        "all_ten": 0.0,
+        "robustness": 0.1
+      }
+    }
+  ],
+  "n_models": 14,
+  "n_verdicts": 70140,
+  "matching_printed_cells": {
+    "all_ten": 11,
+    "robustness": 6,
+    "average": 4
+  }
+}

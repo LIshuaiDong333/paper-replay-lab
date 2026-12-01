@@ -1,0 +1,98 @@
+{
+  "upstream_commit": "988ff3c61b9f7632d780ae27c83260de75b3c95f",
+  "input_sha256": "f1a25c2b4a120cee4d5aeaffb0923fd55503149700a4b1de1ab0276f5b59b185",
+  "overall": {
+    "total": 1584,
+    "full_image_hits": 866,
+    "mvp_hits": 1030,
+    "rescued": 216,
+    "lost": 52
+  },
+  "by_group": {
+    "Dev": {
+      "total": 299,
+      "full_image_hits": 158,
+      "mvp_hits": 183,
+      "rescued": 35,
+      "lost": 10
+    },
+    "CAD": {
+      "total": 261,
+      "full_image_hits": 127,
+      "mvp_hits": 163,
+      "rescued": 42,
+      "lost": 6
+    },
+    "Creative": {
+      "total": 344,
+      "full_image_hits": 169,
+      "mvp_hits": 205,
+      "rescued": 50,
+      "lost": 14
+    },
+    "Scientific": {
+      "total": 254,
+      "full_image_hits": 145,
+      "mvp_hits": 167,
+      "rescued": 29,
+      "lost": 7
+    },
+    "Office": {
+      "total": 230,
+      "full_image_hits": 170,
+      "mvp_hits": 190,
+      "rescued": 25,
+      "lost": 5
+    },
+    "OS": {
+      "total": 196,
+      "full_image_hits": 97,
+      "mvp_hits": 122,
+      "rescued": 35,
+      "lost": 10
+    }
+  },
+  "by_ui_type": {
+    "icon": {
+      "total": 604,
+      "full_image_hits": 148,
+      "mvp_hits": 241,
+      "rescued": 109,
+      "lost": 16
+    },
+    "text": {
+      "total": 980,
+      "full_image_hits": 718,
+      "mvp_hits": 789,
+      "rescued": 107,
+      "lost": 36
+    }
+  },
+  "first_occurrence_per_image_instruction_box": {
+    "total": 1581,
+    "full_image_hits": 864,
+    "mvp_hits": 1029,
+    "rescued": 216,
+    "lost": 51
+  },
+  "sensitivity_threshold_px_vs_hits": {
+    "0": 1025,
+    "5": 1027,
+    "10": 1030,
+    "14": 1030,
+    "25": 1032,
+    "40": 1034
+  },
+  "checks": {
+    "different_final_points": 0,
+    "different_hit_labels": 0,
+    "no_prediction_in_any_view": 1,
+    "no_full_image_prediction": 10,
+    "released_correct": 1030,
+    "released_total": 1584
+  },
+  "paper_table_percent": {
+    "Qwen3-VL-8B-Instruct": 55.0,
+    "with_MVP": 65.3
+  }
+}

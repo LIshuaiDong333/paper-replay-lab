@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="四篇机器学习会议论文的交互式复现。按软件、模型和语料检查公开数据，与论文数值逐项对照。">
+<title>论文复现实验室 · Paper Replay Lab</title>
+<link rel="stylesheet" href="./site.css">
+<script defer src="./site.js"></script>
+</head>
+<body>
+<a class="skip" href="#reading">跳到实验</a>
+<header class="mast"><div class="wrap mast-inner"><a href="#mvp" class="brand" aria-label="Paper Replay Lab 首页"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Paper Replay Lab</a><a href="https://github.com/LIshuaiDong333/paper-replay-lab">GitHub 仓库 ↗</a></div></header>
+<main class="wrap">
+<section class="cover"><h1>论文复现实验室<span>.</span></h1><p>从发表的论文走到可核对的数字。<br>切换实验，查看公开数据和算子对照中的实际结果。</p></section>
+<nav aria-label="选择论文">
+<a href="#mvp"><span>GUI 定位</span><b>MVP</b></a><a href="#dynamath"><span>数学推理</span><b>DynaMath</b></a><a href="#differential"><span>注意力机制</span><b>Differential Transformer</b></a><a href="#superbpe"><span>文本分词</span><b>SuperBPE</b></a>
+</nav>
+<article id="reading" tabindex="-1" aria-busy="true">
+<section class="context"><p id="venue" class="venue"></p><h2 id="question"></h2><p id="intro"></p><hr><h3>怎样复现</h3><p id="method"></p><h3>结果的适用范围</h3><p id="scope"></p><div id="links" class="links"></div></section>
+<section class="experiment" aria-labelledby="exp-title"><div class="exp-head"><h3 id="exp-title">实验结果</h3><label id="control-label" for="control"></label><select id="control" disabled></select></div><div id="results" aria-live="polite">正在加载复现结果…</div></section>
+</article>
+<noscript>请启用 JavaScript 读取实验数据，或从 <a href="https://github.com/LIshuaiDong333/paper-replay-lab">仓库中文讲解</a>阅读复现。</noscript>
+</main>
+</body>
+</html>

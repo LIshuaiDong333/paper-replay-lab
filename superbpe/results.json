@@ -1,0 +1,142 @@
+{
+  "tokenizers_version": "0.21.4",
+  "base_vocabulary": 200000,
+  "transition": 80000,
+  "documents": [
+    {
+      "group": "fiction",
+      "document": "austen-emma",
+      "bytes": 887071,
+      "bpe": {
+        "tokens": 215647,
+        "cross_word_tokens": 0
+      },
+      "superbpe": {
+        "tokens": 145655,
+        "cross_word_tokens": 35901
+      }
+    },
+    {
+      "group": "fiction",
+      "document": "carroll-alice",
+      "bytes": 144395,
+      "bpe": {
+        "tokens": 38049,
+        "cross_word_tokens": 0
+      },
+      "superbpe": {
+        "tokens": 25498,
+        "cross_word_tokens": 6153
+      }
+    },
+    {
+      "group": "fiction",
+      "document": "melville-moby_dick",
+      "bytes": 1242990,
+      "bpe": {
+        "tokens": 318170,
+        "cross_word_tokens": 0
+      },
+      "superbpe": {
+        "tokens": 227823,
+        "cross_word_tokens": 41052
+      }
+    },
+    {
+      "group": "tutorial",
+      "document": "controlflow",
+      "bytes": 40760,
+      "bpe": {
+        "tokens": 10882,
+        "cross_word_tokens": 0
+      },
+      "superbpe": {
+        "tokens": 8174,
+        "cross_word_tokens": 939
+      }
+    },
+    {
+      "group": "tutorial",
+      "document": "datastructures",
+      "bytes": 24846,
+      "bpe": {
+        "tokens": 7423,
+        "cross_word_tokens": 0
+      },
+      "superbpe": {
+        "tokens": 5578,
+        "cross_word_tokens": 606
+      }
+    },
+    {
+      "group": "tutorial",
+      "document": "errors",
+      "bytes": 24234,
+      "bpe": {
+        "tokens": 6126,
+        "cross_word_tokens": 0
+      },
+      "superbpe": {
+        "tokens": 4802,
+        "cross_word_tokens": 479
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "At the end of the day, the rest of the team went home.",
+      "bpe": [
+        "At",
+        " the",
+        " end",
+        " of",
+        " the",
+        " day",
+        ",",
+        " the",
+        " rest",
+        " of",
+        " the",
+        " team",
+        " went",
+        " home",
+        "."
+      ],
+      "superbpe": [
+        "At the",
+        " end of the day",
+        ", the",
+        " rest of the team",
+        " went",
+        " home."
+      ]
+    },
+    {
+      "text": "for index in range(10): return value[index]",
+      "bpe": [
+        "for",
+        " index",
+        " in",
+        " range",
+        "(",
+        "10",
+        "):",
+        " return",
+        " value",
+        "[",
+        "index",
+        "]"
+      ],
+      "superbpe": [
+        "for",
+        " index",
+        " in range(",
+        "10",
+        "):",
+        " return value",
+        "[index",
+        "]"
+      ]
+    }
+  ]
+}
